@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Articolo — Katwo83 blatera, ma non solo...</title>
+  <meta
+    name="description"
+    content="Leggi l'articolo completo su Katwo83 blatera, ma non solo..."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true">
+    <div id="reading-progress-bar" class="reading-progress__bar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Vai alla homepage di Katwo83 blatera, ma non solo...">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span class="brand-text">Katwo83 <em>blatera, ma non solo...</em></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="index.html">Home</a>
+        <a href="index.html#articoli" class="is-active">Articoli</a>
+        <a href="chi-sono.html">Chi sono</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Apri il menu di navigazione"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <line x1="4" y1="8" x2="20" y2="8"></line>
+          <line x1="4" y1="16" x2="20" y2="16"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Navigazione mobile">
+    <a href="index.html">Home</a>
+    <a href="index.html#articoli" class="is-active">Articoli</a>
+    <a href="chi-sono.html">Chi sono</a>
+  </nav>
+
+  <main class="article-page">
+    <div class="container">
+      <div class="article-topbar">
+        <a class="btn-secondary" href="index.html">
+          <span aria-hidden="true">←</span> Torna alla home
+        </a>
+
+        <div class="article-tools" aria-label="Strumenti di lettura">
+          <button type="button" class="tool-btn" id="font-decrease" aria-label="Riduci dimensione testo" title="Testo più piccolo">
+            A−
+          </button>
+          <button type="button" class="tool-btn" id="font-increase" aria-label="Aumenta dimensione testo" title="Testo più grande">
+            A+
+          </button>
+          <button type="button" class="tool-btn" id="copy-link-top" aria-label="Copia il link dell'articolo" title="Copia link">
+            Copia link
+          </button>
+        </div>
+      </div>
+
+      <article id="article-root">
+        <!-- Contenuto dell'articolo caricato dinamicamente da app.js -->
+        <noscript>
+          <div class="empty-state">
+            Per leggere gli articoli di esempio è necessario attivare JavaScript nel browser.
+            <br><br>
+            <a class="btn-secondary" href="index.html">← Torna alla home</a>
+          </div>
+        </noscript>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        Katwo83 blatera, ma non solo... &nbsp;·&nbsp; © <span id="current-year">2026</span>
+      </div>
+      <nav class="footer-links" aria-label="Collegamenti footer">
+        <a href="index.html">Home</a>
+        <a href="index.html#articoli">Articoli</a>
+        <a href="chi-sono.html">Chi sono</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="articoli.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

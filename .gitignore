@@ -1,0 +1,11 @@
+# Foto originali / non usate dal sito (evita di pubblicarle online)
+images/Profilo.jpg
+images/profilopop.jpg
+images/photoblog.jpg
+
+# File temporanei di sistema ed editor
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
