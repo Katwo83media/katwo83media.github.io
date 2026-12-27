@@ -7,6 +7,73 @@
 
 const ARTICLES = [
   {
+    slug: "l-ultimo-degli-stronzi-dark-souls",
+    title: "L'ultimo degli stronzi",
+    subtitle:
+      "Come Dark Souls è passato dall'essere un titolo di nicchia a un fenomeno culturale che ha ridefinito il videogioco contemporaneo",
+    category: "Videogiochi",
+    filterKeys: ["videogiochi"],
+    date: "27 dicembre 2026",
+    isoDate: "2026-12-27",
+    readingTime: "5 min di lettura",
+    cover: "images/darksouls1.jpg",
+    coverAlt: "Il cavaliere non-morto in piedi davanti al falò acceso tra antiche rovine notturne sotto il volo di un corvo",
+    coverCaption: "Un non-morto qualunque, un falò acceso nell'oscurità e un mondo pronto a mettere alla prova ogni certezza.",
+    excerpt:
+      "Dall'esordio di nicchia al fenomeno globale alimentato dalla rete: come Dark Souls ha rivoluzionato architettura di gioco, narrazione ambientale e il significato stesso della difficoltà.",
+    tags: ["Videogiochi", "Dark Souls", "FromSoftware", "Game Design"],
+    body: `
+      <p class="has-dropcap">Quando si ripercorre la storia recente del videogioco, degli ultimi dieci o quindici anni, è pressoché impossibile non soffermarsi sull'impatto generato dal primo Dark Souls. Eppure, per comprenderne davvero la portata storica, occorre fare un passo indietro e liberarsi della patina mitologica che oggi lo avvolge: al momento della sua uscita, l'opera di FromSoftware non nacque affatto sotto la stella del grande successo commerciale.</p>
+
+      <p>All'esordio, Dark Souls era un prodotto di nicchia, accolto da un pubblico ristretto e quasi carbonaro — &ldquo;quattro stronzi&rdquo;, per dirla con la stessa schiettezza con cui il gioco stesso tratta il proprio protagonista, un non-morto qualunque privo di gloria e destinato a soccombere. Una sorte non dissimile da quella toccata poco prima al suo diretto predecessore spirituale, Demon's Souls, titolo altrettanto spigoloso e lontano dalle logiche del mercato di massa dell'epoca.</p>
+
+      <h2>La spinta della rete: tra meme e sfide impossibili</h2>
+      <p>La vera consacrazione di Dark Souls non è arrivata dalle classiche campagne pubblicitarie, bensì dalla rete. Il gioco è cresciuto in simbiosi con l'espansione capillare di internet nelle case di tutti, trasformandosi rapidamente in un fenomeno collettivo alimentato dal passaparola digitale, dai meme e dalla cultura delle challenge.</p>
+
+      <p>Mentre l'industria videoludica sembrava orientata a semplificare l'esperienza per renderla accessibile a chiunque, Dark Souls veniva raccontato — e in parte promosso — come una prova di resistenza pura: un'opera ostica, che richiedeva dedizione, pazienza e spirito di sacrificio. È nata così una sfida culturale. Migliaia di giocatori hanno raccolto il guanto, spinti dal desiderio di mettersi alla prova e di condividere le proprie disavventure online, portando il titolo sulla bocca di tutti e trasformando la difficoltà da barriera d'ingresso a vero e proprio marchio di fabbrica.</p>
+
+      <figure class="article-figure article-figure--wide">
+        <img src="images/darksouls4.jpg" alt="Scontro con il boss Demone Toro sul ponte di pietra dei bastioni del Borgo dei Non Morti, con l'interfaccia di gioco visibile" loading="lazy">
+        <figcaption>Il Demone Toro sui bastioni del Borgo dei Non Morti: uno degli scontri simbolo che hanno alimentato il passaparola e il mito della sfida.</figcaption>
+      </figure>
+
+      <h2>Le radici profonde: da Demon's Souls a King's Field e Otogi</h2>
+      <p>Tuttavia, ridurre Dark Souls a un semplice fenomeno figlio di internet sarebbe un errore di prospettiva. Le sue fondamenta affondano in una precisa tradizione autoriale che parte da Demon's Souls — da cui eredita gran parte dell'impianto ludico e atmosferico — e risale ancora più indietro nel tempo, fino a King's Field e alle prime produzioni dello studio giapponese negli anni Novanta.</p>
+
+      <p>Non solo: scavando nella genealogia creativa di FromSoftware, in Dark Souls si possono rintracciare anche le vene di opere meno celebrate ma altrettanto significative, come Otogi: Myth of Demons, celebre esclusiva per la prima Xbox uscita all'inizio degli anni Duemila. Già in quel titolo d'azione cupo e malinconico si intravedevano alcuni semi estetici, tematici e di combattimento che avrebbero poi trovato la loro forma più matura a Lordran.</p>
+
+      <figure class="article-figure article-figure--compact">
+        <img src="images/darksouls5.jpg" alt="Uno stregone lancia un incantesimo azzurro contro un guardiano vegetale in una foresta oscura e nebbiosa" loading="lazy">
+        <figcaption>Magia, foreste cupe e creature antiche: un immaginario dark fantasy che affonda le radici nella storia profonda di FromSoftware.</figcaption>
+      </figure>
+
+      <h2>L'architettura dell'impossibile e il linguaggio della solitudine</h2>
+      <p>A rendere Dark Souls un'opera irripetibile nei cinquant'anni di storia del medium è innanzitutto la sua architettura. Lordran non è una semplice sequenza di livelli, ma un organismo compatto, interconnesso sia in orizzontale che in verticale: un level design magistrale, capace di ripiegarsi su se stesso con scorciatoie vertiginose che nessuno, prima o dopo, è mai riuscito a replicare con la stessa coerenza.</p>
+
+      <p>A questo impianto spaziale si accompagna una densità emotiva rarissima. L'atmosfera del gioco avvolge il giocatore in un senso costante di solitudine, malinconia e paura, restituendo con lucidità il peso e l'avvicinamento alla morte. In questo mondo decadente si muove una galleria di personaggi secondari straordinariamente caratterizzati: comprimari destinati a rimanere impressi nella memoria proprio per la loro fragilità umana. Sul piano strettamente ludico, invece, l'arsenale offerto dal gioco dimostra come non serva una quantità sterminata di equipaggiamento per creare profondità: ogni arma possiede una propria identità e un moveset dedicato, capace di modificare radicalmente l'approccio allo scontro e l'intero ritmo del gameplay.</p>
+
+      <figure class="article-figure article-figure--wide">
+        <img src="images/darksouls2.jpg" alt="Duello ravvicinato all'arma bianca contro un cavaliere con mantello lacero e scudo circolare tra colonne di pietra gotiche" loading="lazy">
+        <figcaption>Ogni arma e ogni scontro hanno peso e carattere propri: postura, scudo e tempismo trasformano ogni duello in una danza tesa e precisa.</figcaption>
+      </figure>
+
+      <h2>L'invenzione di una nuova grammatica narrativa</h2>
+      <p>Ma la vera rivoluzione silenziosa di Dark Souls risiede nel modo in cui sceglie di raccontarsi. FromSoftware ha codificato una grammatica narrativa inedita per il videogioco: una storia che non viene mai spiegata frontalmente né imposta attraverso lunghi dialoghi o filmati didascalici, ma soltanto suggerita.</p>
+
+      <p>È una narrazione ambientale e frammentaria, affidata all'architettura dei luoghi, al posizionamento dei nemici e, soprattutto, alle descrizioni degli oggetti raccolti lungo il cammino. Al giocatore non viene consegnata una trama pronta all'uso, bensì gli indizi per ricostruirla da sé, trasformando l'esplorazione in un vero e proprio lavoro archeologico.</p>
+
+      <p>Quella che a molti apparve come una rivoluzione improvvisa era dunque il punto di arrivo di una lunga evoluzione: un modo di intendere lo spazio, il pericolo e il racconto che non aveva mai smesso di esistere, ma che solo grazie al cortocircuito tra rigore ludico e cultura digitale è riuscito infine a conquistare il centro della scena.</p>
+
+      <figure class="article-figure article-figure--wide">
+        <img src="images/darksouls3.jpg" alt="Un cavaliere inginocchiato accanto a un falò acceso in una camera di pietra oscura e silenziosa" loading="lazy">
+        <figcaption>Un istante di quiete davanti alla brace: tra rovine mute e penombre, ciò che resta non detto pesa più di qualsiasi filmato.</figcaption>
+      </figure>
+
+      <h2>Oltre il mito della difficoltà: imparare a leggere il codice</h2>
+      <p>Eppure, a distanza di anni, il più grande equivoco legato a Dark Souls resta proprio il mito della sua presunta inaccessibilità. Quella di FromSoftware non è mai stata una difficoltà arbitraria o punitiva fine a se stessa, bensì una difficoltà puramente empirica: un muro che si sgretola non appena si inizia a osservare, sperimentare e comprendere le regole che governano Lordran. Mano a mano che la conoscenza del mondo e dei suoi ritmi si sedimenta, la fatica lascia spazio alla lucidità; ciò che all'inizio appariva ostile e impenetrabile diventa improvvisamente intellegibile. Accade allora qualcosa di molto simile al risveglio di Neo in Matrix: il giocatore smette di subire lo scontro e inizia a &ldquo;vedere il codice&rdquo; dietro ogni animazione, ogni passo e ogni trappola. Ed è proprio in quell'istante che l'ultimo degli stronzi, partito senza nulla e destinato a fallire, scopre di avere finalmente il pieno controllo del proprio destino.</p>
+    `
+  },
+  {
     slug: "politica-scorrimento-infinito",
     title: "La politica nell'epoca dello scorrimento infinito",
     subtitle:
