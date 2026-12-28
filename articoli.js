@@ -21,7 +21,7 @@ const ARTICLES = [
     coverCaption: "Un non-morto qualunque, un falò acceso nell'oscurità e un mondo pronto a mettere alla prova ogni certezza.",
     excerpt:
       "Dall'esordio di nicchia al fenomeno globale alimentato dalla rete: come Dark Souls ha rivoluzionato architettura di gioco, narrazione ambientale e il significato stesso della difficoltà.",
-    tags: ["Videogiochi", "Dark Souls", "FromSoftware", "Game Design"],
+    tags: ["Videogiochi", "Dark Souls", "FromSoftware", "Hidetaka Miyazaki", "Game Design"],
     body: `
       <p class="has-dropcap">Quando si ripercorre la storia recente del videogioco, degli ultimi dieci o quindici anni, è pressoché impossibile non soffermarsi sull'impatto generato dal primo Dark Souls. Eppure, per comprenderne davvero la portata storica, occorre fare un passo indietro e liberarsi della patina mitologica che oggi lo avvolge: al momento della sua uscita, l'opera di FromSoftware non nacque affatto sotto la stella del grande successo commerciale.</p>
 
@@ -42,6 +42,8 @@ const ARTICLES = [
 
       <p>Non solo: scavando nella genealogia creativa di FromSoftware, in Dark Souls si possono rintracciare anche le vene di opere meno celebrate ma altrettanto significative, come Otogi: Myth of Demons, celebre esclusiva per la prima Xbox uscita all'inizio degli anni Duemila. Già in quel titolo d'azione cupo e malinconico si intravedevano alcuni semi estetici, tematici e di combattimento che avrebbero poi trovato la loro forma più matura a Lordran.</p>
 
+      <p>A raccogliere quell'eredità e darle una forma definitiva fu Hidetaka Miyazaki, director e mente creativa del progetto (nonché co-produttore), approdato in FromSoftware nel 2004 e già regista di Demon's Souls. Miyazaki supervisionò in prima persona non soltanto la struttura ludica, ma l'intera visione estetica e narrativa dell'opera — affiancando il team artistico nella definizione di luoghi, creature e atmosfere decadenti — fino a imprimere a Lordran un'impronta inconfondibile: un approccio autoriale che, nel 2014, lo avrebbe portato fino alla presidenza dello studio.</p>
+
       <figure class="article-figure article-figure--compact">
         <img src="images/darksouls5.jpg" alt="Uno stregone lancia un incantesimo azzurro contro un guardiano vegetale in una foresta oscura e nebbiosa" loading="lazy">
         <figcaption>Magia, foreste cupe e creature antiche: un immaginario dark fantasy che affonda le radici nella storia profonda di FromSoftware.</figcaption>
@@ -58,9 +60,9 @@ const ARTICLES = [
       </figure>
 
       <h2>L'invenzione di una nuova grammatica narrativa</h2>
-      <p>Ma la vera rivoluzione silenziosa di Dark Souls risiede nel modo in cui sceglie di raccontarsi. FromSoftware ha codificato una grammatica narrativa inedita per il videogioco: una storia che non viene mai spiegata frontalmente né imposta attraverso lunghi dialoghi o filmati didascalici, ma soltanto suggerita.</p>
+      <p>Ma la vera rivoluzione silenziosa di Dark Souls risiede nel modo in cui sceglie di raccontarsi. Sotto la guida di Miyazaki, FromSoftware ha codificato una grammatica narrativa inedita per il videogioco: una storia che non viene mai spiegata frontalmente né imposta attraverso lunghi dialoghi o filmati didascalici, ma soltanto suggerita.</p>
 
-      <p>È una narrazione ambientale e frammentaria, affidata all'architettura dei luoghi, al posizionamento dei nemici e, soprattutto, alle descrizioni degli oggetti raccolti lungo il cammino. Al giocatore non viene consegnata una trama pronta all'uso, bensì gli indizi per ricostruirla da sé, trasformando l'esplorazione in un vero e proprio lavoro archeologico.</p>
+      <p>È una narrazione ambientale e frammentaria, affidata all'architettura dei luoghi, al posizionamento dei nemici e, soprattutto, alle descrizioni degli oggetti raccolti lungo il cammino. Al giocatore non viene consegnata una trama pronta all'uso, bensì gli indizi per ricostruirla da sé, trasformando l'esplorazione in un vero e proprio lavoro archeologico — un'idea nata, come ha raccontato lo stesso Miyazaki, dall'abitudine infantile di leggere romanzi complessi di cui non comprendeva ogni parola, colmando i vuoti con la propria immaginazione.</p>
 
       <p>Quella che a molti apparve come una rivoluzione improvvisa era dunque il punto di arrivo di una lunga evoluzione: un modo di intendere lo spazio, il pericolo e il racconto che non aveva mai smesso di esistere, ma che solo grazie al cortocircuito tra rigore ludico e cultura digitale è riuscito infine a conquistare il centro della scena.</p>
 
