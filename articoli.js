@@ -15,7 +15,7 @@ const ARTICLES = [
     filterKeys: ["videogiochi"],
     date: "27 dicembre 2026",
     isoDate: "2026-12-27",
-    readingTime: "5 min di lettura",
+    readingTime: "7 min di lettura",
     cover: "images/darksouls1.jpg",
     coverAlt: "Il cavaliere non-morto in piedi davanti al falò acceso tra antiche rovine notturne sotto il volo di un corvo",
     coverCaption: "Un non-morto qualunque, un falò acceso nell'oscurità e un mondo pronto a mettere alla prova ogni certezza.",
@@ -52,7 +52,32 @@ const ARTICLES = [
       <h2>L'architettura dell'impossibile e il linguaggio della solitudine</h2>
       <p>A rendere Dark Souls un'opera irripetibile nei cinquant'anni di storia del medium è innanzitutto la sua architettura. Lordran non è una semplice sequenza di livelli, ma un organismo compatto, interconnesso sia in orizzontale che in verticale: un level design magistrale, capace di ripiegarsi su se stesso con scorciatoie vertiginose che nessuno, prima o dopo, è mai riuscito a replicare con la stessa coerenza.</p>
 
-      <p>A questo impianto spaziale si accompagna una densità emotiva rarissima. L'atmosfera del gioco avvolge il giocatore in un senso costante di solitudine, malinconia e paura, restituendo con lucidità il peso e l'avvicinamento alla morte. In questo mondo decadente si muove una galleria di personaggi secondari straordinariamente caratterizzati: comprimari destinati a rimanere impressi nella memoria proprio per la loro fragilità umana. Sul piano strettamente ludico, invece, l'arsenale offerto dal gioco dimostra come non serva una quantità sterminata di equipaggiamento per creare profondità: ogni arma possiede una propria identità e un moveset dedicato, capace di modificare radicalmente l'approccio allo scontro e l'intero ritmo del gameplay.</p>
+      <p>A questo impianto spaziale si accompagna una densità emotiva rarissima. L'atmosfera del gioco avvolge il giocatore in un senso costante di solitudine, malinconia e paura, restituendo con lucidità il peso e l'avvicinamento alla morte. In questo mondo decadente si muove una galleria di personaggi secondari straordinariamente caratterizzati: comprimari destinati a rimanere impressi nella memoria proprio per la loro fragilità umana.</p>
+
+      <h3>I Boss di Dark Souls: tra icone immortali e scivoloni indimenticabili</h3>
+      <p>Quando si parla di Dark Souls e dei personaggi che hanno reso celebre la sua lore, è impossibile non soffermarsi sui suoi boss. Alcuni di questi scontri non sono semplici ostacoli ludici, ma vere e proprie pietre miliari che hanno plasmato l'immaginario collettivo e il cult del medium videoludico.</p>
+
+      <p>Dall'altro lato della medaglia, però, il capolavoro di FromSoftware nasconde anche qualche passo falso: battaglie rimaste nella storia per i motivi sbagliati.</p>
+
+      <h4>Le icone che hanno fatto la storia</h4>
+      <p>Nel pantheon di Lordran troviamo avversari indimenticabili, capaci di dettare il ritmo dell'avventura e di restare impressi nella memoria di ogni giocatore:</p>
+      <ul>
+        <li><strong>I primi veri banchi di prova:</strong> Il Demone Toro e il Demone Capra, protagonisti di battaglie claustrofobiche che hanno insegnato a milioni di giocatori cosa significhi davvero &ldquo;non mollare mai&rdquo;, fino ad arrivare ai Gargoyle della Campana, il primo vero muro cooperativo del gioco.</li>
+        <li><strong>La malinconia e la leggenda:</strong> Come non citare Sif, il Grande Lupo Grigio, uno degli scontri più emozionanti e tragici dell'intera opera, o Priscilla il Mezzosangue, custode solitaria del Mondo Dipinto di Ariamis.</li>
+        <li><strong>La prova definitiva:</strong> Ornstein l'Ammazzadraghi e Smough il Giustiziere rappresentano l'apice del game design di Dark Souls, una danza letale ad Anor Londo diventata sinonimo stesso di sfida videoludica.</li>
+        <li><strong>I signori delle anime:</strong> La fase finale ci mette di fronte a entità monumentali come Quelaag, la Strega del Caos, l'abisso opprimente dei Quattro Re, la follia cristallina di Seath il Senzascaglie e l'oscurità macabra di Nito, il Primo dei Morti. Tutto questo, ovviamente, fino al malinconico e leggendario epilogo contro Gwyn, il Lord dei Tizzoni.</li>
+      </ul>
+
+      <h4>I boss &ldquo;problematici&rdquo;: il lato oscuro di Lordran</h4>
+      <p>Non tutte le ciambelle riescono col buco, nemmeno a Miyazaki. Nel corso dell'avventura ci si imbatte in boss decisamente più &ldquo;compromettenti&rdquo;, spesso criticati dalla community per scelte di design discutibili o per un bilanciamento rivedibile:</p>
+      <ul>
+        <li><strong>La Culla del Caos:</strong> Probabilmente il boss più odiato della serie, trasformato in un frustrante gioco di piattaforme dove basta un colpo mal calibrato per finire nel vuoto.</li>
+        <li><strong>Scarica Infinita:</strong> Più che un combattimento vero e proprio, è uno scontro spesso risolto tramite un celebre cheese (un trucco di game design voluto dagli sviluppatori) che lo rende tanto iconico quanto goffo.</li>
+        <li><strong>La Farfalla della Luna:</strong> Affascinante dal punto di vista estetico e musicale, ma meccanicamente limitata a un'attesa snervante prima di poter sferrare qualche colpo.</li>
+        <li><strong>Girandola:</strong> Celebre non per la sua letalità, ma per l'esatto opposto. È universalmente riconosciuto come uno dei boss più facili e sbrigativi mai creati, spesso sconfitto in pochi secondi prima ancora che possa mostrare i suoi attacchi.</li>
+      </ul>
+
+      <p>Sul piano strettamente ludico, invece, l'arsenale offerto dal gioco dimostra come non serva una quantità sterminata di equipaggiamento per creare profondità: ogni arma possiede una propria identità e un moveset dedicato, capace di modificare radicalmente l'approccio allo scontro e l'intero ritmo del gameplay.</p>
 
       <figure class="article-figure article-figure--wide">
         <img src="images/darksouls2.jpg" alt="Duello ravvicinato all'arma bianca contro un cavaliere con mantello lacero e scudo circolare tra colonne di pietra gotiche" loading="lazy">
